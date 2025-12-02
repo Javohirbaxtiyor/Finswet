@@ -1,0 +1,35 @@
+.content-wrapper {
+  max-width: 760px;
+  margin: 0 auto; 
+}
+
+.banner-img {
+    width: 100%;
+    border-radius: 4px;
+  }
+  .author-img {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+  }
+  .author-name {
+    color: #5B38FF;
+    cursor: pointer;
+    transition: 0.2s;
+  }
+  
+  .author-name:hover {
+    color: #3f1dd6;
+  }
+  
+  .tag {
+    color: #000;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+  }
+  
+  .tag:hover {
+    color: #5B38FF;
+  }
+  

@@ -1,0 +1,28 @@
+.category-card {
+    width: 296px;
+    height: 221px;
+    background: white;
+    border: 1px solid #e6e6e6;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .category-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+  }
+  
+  .active-card {
+    background: #ffcf48;
+    border-color: #ffcf48;
+  }
+  
+  .category-icon {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .small-text {
+    font-size: 14px;
+  }
+  

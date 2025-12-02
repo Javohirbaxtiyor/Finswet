@@ -1,0 +1,27 @@
+.form-control {
+    border-radius: 8px;
+    border: 1px solid #dcdcdc;
+    font-size: 14px;
+    padding: 12px 14px;
+  }
+  
+  .form-control:focus {
+    border-color: #ffc93c !important;
+    box-shadow: 0 0 0 2px rgba(255, 201, 60, 0.4) !important;
+  }
+  .register-btn {
+    background: #ffd24c;
+    border-radius: 8px;
+    border: none;
+    transition: 0.2s ease-in-out;
+    color: #000;
+  }
+  
+  .register-btn:hover {
+    background: #ffcd38;
+    cursor: pointer;
+  }
+  h2 {
+    color: #2e2e2e;
+  }
+  

@@ -1,0 +1,13 @@
+.register-btn {
+    background: #ffd24c;
+    border-radius: 8px;
+    border: none;
+    transition: 0.2s ease-in-out;
+    color: #000;
+  }
+  
+  .register-btn:hover {
+    background: #ffcd38;
+    cursor: pointer;
+  }
+  
